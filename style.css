@@ -1,0 +1,168 @@
+body {
+  font-family: "Georgia", serif;
+  background: linear-gradient(120deg, #ffe0f0, #d0eaff);
+  color: #333;
+  margin: 0;
+  padding: 40px;
+}
+
+.page-title {
+  text-align: center;
+  color: #4a4c4f;
+  font-size: 2em;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 5px rgba(103, 99, 99, 0.6);
+}
+
+.quote {
+  margin: 20px auto;
+  padding: 20px;
+  width: 70%;
+  border-radius: 15px;
+  border-left: 8px solid;
+   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.quote a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.quote-1 {
+  background-color: #fff8f0;
+  border-color: #ffaf87;
+  font-style: italic;
+}
+.quote-1:hover {
+  background-color: #ffe8d6;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+  text-decoration: underline;
+}
+
+.quote-2 {
+  background-color: #f0faff;
+  border-color: #00bcd4;
+  text-align: left;
+  font-style: italic;
+}
+.quote-2:hover {
+  background-color: #ccf3ff;
+  transition: 0.3s;
+  transform: scale(1.02);
+  text-decoration: underline;
+
+}
+
+.quote-3 {
+  background-color: #fff8f0;
+  border-color: #ff6b6b;
+  text-align:left;
+  font-size: 1.1em;
+  font-style: italic;
+}
+.quote-3:hover  {
+  background-color: rgb(241, 202, 209);
+  text-decoration: underline;
+  transform: scale(1.02);
+  transition: 0.3s;
+}
+
+.quote-4 {
+  background-color: #f0fff4;
+  border-color: #2ecc71;
+  font-style: italic;
+}
+.quote-4:hover {
+  background-color: #d1ffd6;
+  transform: scale(1.02);
+  transition: 0.3s;
+  text-decoration: underline;
+}
+
+.quote-5 {
+  background-color: #f0d7f5;
+  border-color: #8e44ad;
+  text-align: justify;
+    font-style: italic;
+}
+.quote-5:hover {
+  background-color: #fac0f9;
+ transform: scale(1.02);
+  transition: 0.3s;
+    text-decoration: underline;
+}
+
+
+.quote-6 {
+  background-color: #fbecf7;
+  border-color: #f51472;
+  font-style: italic;
+}
+.quote-6:hover {
+  background-color: #f8cad9;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+  text-decoration: underline;
+}
+
+
+.quote-7 {
+  background-color: #f0f2d0;
+  border-color: #f4fc0d;
+  font-style: italic;
+}
+.quote-7:hover {
+  background-color: #f7fcb7;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+  text-decoration: underline;
+}
+
+
+.quote-8 {
+  background-color: #fcded5;
+  border-color: #f40606;
+  font-style: italic;
+}
+.quote-8:hover {
+  background-color: #f2c5ba;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+  text-decoration: underline;
+}
+
+
+.quote-9 {
+  background-color: #e7d9cb;
+  border-color: #432121;
+  font-style: italic;
+}
+.quote-9:hover {
+  background-color: #cbb9acda;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+  text-decoration: underline;
+}
+
+.quote-10 {
+  background-color: #b6f4d9;
+  border-color: #095c35;
+  font-style: italic;
+}
+.quote-10:hover {
+  background-color: #87dcaf;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+  text-decoration: underline;
+}
+
+cite {
+  display: block;
+  margin-top: 10px;
+  text-align: right;
+  color: #555;
+  font-style: normal;
+  font-size: 0.9em; 
+}
